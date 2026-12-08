@@ -1,0 +1,13 @@
+[package]
+name = "designops-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+crossterm = "0.29.0"
+figlet-rs = "1.0.0"
+unicode-width = "0.2.3"
+
+[dev-dependencies]
+portable-pty = "0.9.0"

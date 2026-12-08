@@ -1,0 +1,4 @@
+# The default MSVC toolchain on this machine has no linker (no Visual Studio
+# Build Tools), so pin the GNU toolchain, which is installed via rustup.
+[toolchain]
+channel = "stable-x86_64-pc-windows-gnu"
